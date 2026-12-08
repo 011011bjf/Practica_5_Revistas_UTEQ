@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta institucional UTEQ -->
+    <color name="uteq_green_900">#0E4128</color>
+    <color name="uteq_green_700">#17623B</color>
+    <color name="uteq_green_500">#2F8F5B</color>
+    <color name="uteq_green_100">#DDEEE3</color>
+    <color name="uteq_green_50">#EEF5F0</color>
+    <color name="uteq_gold">#C7A30A</color>
+    <color name="uteq_gold_100">#FBF1C7</color>
+    <color name="uteq_gold_bright">#E3B53A</color>
+    <color name="uteq_gold_900">#5C4A00</color>
+
+    <!-- Superficies y texto -->
+    <color name="surface">#F3F6F4</color>
+    <color name="outline">#D6E4D9</color>
+    <color name="text_primary">#1B2B22</color>
+    <color name="text_secondary">#4F6056</color>
+    <color name="error">#B3261E</color>
+</resources>
